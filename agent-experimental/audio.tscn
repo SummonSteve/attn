@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://b718m5yvhgqbo"]
+
+[ext_resource type="Script" uid="uid://777vnwqnc1gp" path="res://Scripts/AudioControl.gd" id="1_qc0l7"]
+
+[node name="Audio" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 300.0
+offset_bottom = 100.0
+script = ExtResource("1_qc0l7")
+
+[node name="MicrophoneInput" type="MicrophoneInput" parent="."]
+
+[node name="DeviceSelector" type="OptionButton" parent="."]
+layout_mode = 1
+offset_right = 300.0
+offset_bottom = 31.0
+
+[node name="VolumeBar" type="ProgressBar" parent="."]
+layout_mode = 1
+offset_top = 40.0
+offset_right = 300.0
+offset_bottom = 67.0
+step = 0.1
+show_percentage = false
+
+[node name="RmsLabel" type="Label" parent="."]
+layout_mode = 1
+offset_top = 75.0
+offset_right = 300.0
+offset_bottom = 98.0
+text = "RMS: 0.0000 (0.0 dB)"

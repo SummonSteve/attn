@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cq10q88vwceir"]
+
+[ext_resource type="PackedScene" uid="uid://b718m5yvhgqbo" path="res://audio.tscn" id="1_audio"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Audio" parent="." instance=ExtResource("1_audio")]
